@@ -1,0 +1,83 @@
+# -------------------------
+# OS / Editor / IDE
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.pyre/
+.tox/
+.env/           # if you use a dir-based virtualenv
+venv/
+.envrc
+
+# If you’re using pip-tools or local wheels
+*.whl
+
+# -------------------------
+# Node / React (frontend)
+# -------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+.pnpm-store/
+coverage/
+build/
+dist/
+.cache/
+.eslintcache
+
+# -------------------------
+# Environment & Secrets
+# -------------------------
+.env
+*.env
+.env.*        # e.g. .env.local, .env.production
+*.key
+*.pem
+
+# -------------------------
+# Logs & Runtime
+# -------------------------
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------
+# Chroma / Vector DB (if local)
+# -------------------------
+chroma/        # adjust if you persist locally
+
+# -------------------------
+# SQLite fallback DB (if used)
+# -------------------------
+*.db
+
+# -------------------------
+# Misc
+# -------------------------
+tmp/
+temp/
